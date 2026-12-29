@@ -98,7 +98,7 @@ components:
 
 **Creative North Star: Light, clear financial services**
 
-White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.
+White space and strong green typography give the site a clear, approachable character. The supplied horizontal logo identifies the firm in the header, and the supplied stacked logo appears in the footer. The header and footer retain light surfaces in both themes to preserve the artwork.
 
 The home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.
 
@@ -175,7 +175,7 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 
 ### Do:
 
-- **Do** use the supplied wordmark in the header and footer and reserve the crest for the favicon.
+- **Do** use the supplied horizontal logo in the header and the stacked logo in the footer.
 - **Do** use original green and gold geometric artwork for the hero.
 - **Do** preserve visible gold focus outlines with a 4px offset.
 - **Do** respect reduced-motion preferences and retain readable text contrast in both themes.
@@ -188,6 +188,6 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 
 ## Assets
 
-The supplied logo files are preserved in `brand/source`. The 1600 × 600 header master, web wordmark and favicon are in `public`. Transparent reversed wordmarks serve the dark theme. The crest appears only in the favicon.
+The supplied logo files are preserved in `brand/source`. The 1600 × 600 horizontal header master, stacked footer logo and crest favicon are in `public`.
 
 The hero uses the locally authored `public/green-planes.svg`, built from layered green planes, gold edges and fine diagonal lines. Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the logo assets.

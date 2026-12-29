@@ -7,8 +7,7 @@ export default function Footer() {
         <div className="footer-main">
           <div className="footer-brand">
             <Link to="/" aria-label="Havenworth & Co. home">
-              <img className="logo-light" src="/havenworth-wordmark.webp" width="860" height="166" alt="Havenworth & Co. — A safe haven for your business." />
-              <img className="logo-dark" src="/havenworth-wordmark-dark.png" width="860" height="166" alt="" />
+              <img src="/havenworth-footer.webp" width="815" height="548" alt="Havenworth & Co. — A safe haven for your business." />
             </Link>
             <p>Havenworth And Company</p>
           </div>

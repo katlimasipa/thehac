@@ -332,7 +332,7 @@
   ],
   "narrative": {
     "northStar": "Light, clear financial services",
-    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.\n\nThe home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
+    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied horizontal logo identifies the firm in the header, and the supplied stacked logo appears in the footer. The header and footer retain light surfaces in both themes.\n\nThe home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
     "keyCharacteristics": [
       "White is the main surface, with pale green for supporting sections.",
       "Strong sans-serif headings establish a clear hierarchy.",
@@ -347,7 +347,7 @@
       }
     ],
     "dos": [
-      "Do use the supplied wordmark in the header and footer and reserve the crest for the favicon.",
+      "Do use the supplied horizontal logo in the header and the stacked logo in the footer.",
       "Do use original green and gold geometric artwork for the hero.",
       "Do preserve visible gold focus outlines with a 4px offset.",
       "Do respect reduced-motion preferences and retain readable text contrast in both themes."

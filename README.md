@@ -28,7 +28,7 @@ The contact form prepares a message in the visitor's email application. It uses 
 
 ## Brand assets
 
-The supplied artwork is preserved in `brand/source`. The 1600 × 600 header master, footer wordmark, reversed wordmarks and crest favicon are in `public`. With Pillow installed, run `python scripts/prepare-brand-assets.py` to regenerate the web assets.
+The supplied artwork is preserved in `brand/source`. The 1600 × 600 horizontal header master, stacked footer logo and crest favicon are in `public`. With Pillow installed, run `python scripts/prepare-brand-assets.py` to regenerate the web assets.
 
 The hero uses original geometric artwork in `public/green-planes.svg`. The site contains no photographs.
 

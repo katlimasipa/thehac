@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-29T10:20:15.774Z",
+  "title": "Design System: Havenworth & Co.",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Forest ink",
+        "canonical": "#183326",
+        "tonalRamp": [
+          "oklch(15% 0.0209 161.5)",
+          "oklch(25% 0.0349 161.5)",
+          "oklch(35% 0.0380 161.5)",
+          "oklch(45% 0.0321 161.5)",
+          "oklch(55% 0.0263 161.5)",
+          "oklch(65% 0.0204 161.5)",
+          "oklch(80% 0.0117 161.5)",
+          "oklch(95% 0.0029 161.5)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted green",
+        "canonical": "#455a4d",
+        "tonalRamp": [
+          "oklch(15% 0.0112 157.6)",
+          "oklch(25% 0.0187 157.6)",
+          "oklch(35% 0.0261 157.6)",
+          "oklch(45% 0.0331 157.6)",
+          "oklch(55% 0.0271 157.6)",
+          "oklch(65% 0.0210 157.6)",
+          "oklch(80% 0.0120 157.6)",
+          "oklch(95% 0.0030 157.6)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Forest green",
+        "canonical": "#17603c",
+        "tonalRamp": [
+          "oklch(15% 0.0318 157.0)",
+          "oklch(25% 0.0531 157.0)",
+          "oklch(35% 0.0743 157.0)",
+          "oklch(45% 0.0899 157.0)",
+          "oklch(55% 0.0736 157.0)",
+          "oklch(65% 0.0572 157.0)",
+          "oklch(80% 0.0327 157.0)",
+          "oklch(95% 0.0082 157.0)"
+        ]
+      },
+      "deep": {
+        "role": "primary",
+        "displayName": "Deep green",
+        "canonical": "#092419",
+        "tonalRamp": [
+          "oklch(15% 0.0251 163.6)",
+          "oklch(25% 0.0387 163.6)",
+          "oklch(35% 0.0335 163.6)",
+          "oklch(45% 0.0284 163.6)",
+          "oklch(55% 0.0232 163.6)",
+          "oklch(65% 0.0181 163.6)",
+          "oklch(80% 0.0103 163.6)",
+          "oklch(95% 0.0026 163.6)"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Antique gold",
+        "canonical": "#b18a36",
+        "tonalRamp": [
+          "oklch(15% 0.0254 83.5)",
+          "oklch(25% 0.0424 83.5)",
+          "oklch(35% 0.0593 83.5)",
+          "oklch(45% 0.0763 83.5)",
+          "oklch(55% 0.0932 83.5)",
+          "oklch(65% 0.1102 83.5)",
+          "oklch(80% 0.0643 83.5)",
+          "oklch(95% 0.0161 83.5)"
+        ]
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Light gold",
+        "canonical": "#e2bd70",
+        "tonalRamp": [
+          "oklch(15% 0.0193 84.5)",
+          "oklch(25% 0.0322 84.5)",
+          "oklch(35% 0.0451 84.5)",
+          "oklch(45% 0.0580 84.5)",
+          "oklch(55% 0.0708 84.5)",
+          "oklch(65% 0.0837 84.5)",
+          "oklch(80% 0.1030 84.5)",
+          "oklch(95% 0.0283 84.5)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.9)",
+          "oklch(25% 0.0000 89.9)",
+          "oklch(35% 0.0000 89.9)",
+          "oklch(45% 0.0000 89.9)",
+          "oklch(55% 0.0000 89.9)",
+          "oklch(65% 0.0000 89.9)",
+          "oklch(80% 0.0000 89.9)",
+          "oklch(95% 0.0000 89.9)"
+        ]
+      },
+      "pale": {
+        "role": "neutral",
+        "displayName": "Pale green",
+        "canonical": "#f3f6f1",
+        "tonalRamp": [
+          "oklch(15% 0.0011 132.4)",
+          "oklch(25% 0.0019 132.4)",
+          "oklch(35% 0.0026 132.4)",
+          "oklch(45% 0.0034 132.4)",
+          "oklch(55% 0.0042 132.4)",
+          "oklch(65% 0.0049 132.4)",
+          "oklch(80% 0.0060 132.4)",
+          "oklch(95% 0.0072 132.4)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Soft rule",
+        "canonical": "#dce3d9",
+        "tonalRamp": [
+          "oklch(15% 0.0025 136.1)",
+          "oklch(25% 0.0042 136.1)",
+          "oklch(35% 0.0059 136.1)",
+          "oklch(45% 0.0076 136.1)",
+          "oklch(55% 0.0093 136.1)",
+          "oklch(65% 0.0110 136.1)",
+          "oklch(80% 0.0135 136.1)",
+          "oklch(95% 0.0083 136.1)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark surface",
+        "canonical": "#102b1d",
+        "tonalRamp": [
+          "oklch(15% 0.0243 158.8)",
+          "oklch(25% 0.0406 158.8)",
+          "oklch(35% 0.0376 158.8)",
+          "oklch(45% 0.0318 158.8)",
+          "oklch(55% 0.0260 158.8)",
+          "oklch(65% 0.0203 158.8)",
+          "oklch(80% 0.0116 158.8)",
+          "oklch(95% 0.0029 158.8)"
+        ]
+      },
+      "dark-panel": {
+        "role": "neutral",
+        "displayName": "Dark panel",
+        "canonical": "#153625",
+        "tonalRamp": [
+          "oklch(15% 0.0248 158.8)",
+          "oklch(25% 0.0414 158.8)",
+          "oklch(35% 0.0466 158.8)",
+          "oklch(45% 0.0394 158.8)",
+          "oklch(55% 0.0323 158.8)",
+          "oklch(65% 0.0251 158.8)",
+          "oklch(80% 0.0143 158.8)",
+          "oklch(95% 0.0036 158.8)"
+        ]
+      },
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Dark rule",
+        "canonical": "#38513e",
+        "tonalRamp": [
+          "oklch(15% 0.0162 151.5)",
+          "oklch(25% 0.0269 151.5)",
+          "oklch(35% 0.0377 151.5)",
+          "oklch(45% 0.0409 151.5)",
+          "oklch(55% 0.0335 151.5)",
+          "oklch(65% 0.0260 151.5)",
+          "oklch(80% 0.0149 151.5)",
+          "oklch(95% 0.0037 151.5)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Cream text",
+        "canonical": "#f3eedc",
+        "tonalRamp": [
+          "oklch(15% 0.0039 94.1)",
+          "oklch(25% 0.0064 94.1)",
+          "oklch(35% 0.0090 94.1)",
+          "oklch(45% 0.0116 94.1)",
+          "oklch(55% 0.0141 94.1)",
+          "oklch(65% 0.0167 94.1)",
+          "oklch(80% 0.0206 94.1)",
+          "oklch(95% 0.0235 94.1)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Muted cream",
+        "canonical": "#c8d1bd",
+        "tonalRamp": [
+          "oklch(15% 0.0051 126.9)",
+          "oklch(25% 0.0085 126.9)",
+          "oklch(35% 0.0119 126.9)",
+          "oklch(45% 0.0153 126.9)",
+          "oklch(55% 0.0187 126.9)",
+          "oklch(65% 0.0221 126.9)",
+          "oklch(80% 0.0273 126.9)",
+          "oklch(95% 0.0095 126.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home and page headlines."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service and form headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Supporting paragraphs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Form labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "transition",
+        "value": "180ms ease",
+        "purpose": "Button colors and arrow movement."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "900px"
+      },
+      {
+        "name": "navigation",
+        "value": "820px"
+      },
+      {
+        "name": "stack",
+        "value": "720px"
+      },
+      {
+        "name": "small",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action for consultation and enquiry.",
+      "html": "<button class=\"ds-button\">Book a consultation <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></button>",
+      "css": ".ds-button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; min-height: 52px; padding: 0 23px; border: 1px solid #17603c; border-radius: 4px; background: #17603c; color: #fffaf0; font: 700 15px/1.25 \"Manrope Variable\", sans-serif; } .ds-button:hover { background: #21543a; border-color: #21543a; } .ds-button:active { background: #123b29; } .ds-button:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Header action",
+      "kind": "button",
+      "refersTo": "button-header",
+      "description": "Compact contact action in the header.",
+      "html": "<button class=\"ds-header-button\">Get in touch <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></button>",
+      "css": ".ds-header-button { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 19px; border: 1px solid #123b29; border-radius: 4px; background: #123b29; color: #fffaf0; font: 700 14px/1.25 \"Manrope Variable\", sans-serif; } .ds-header-button:hover { background: #21543a; } .ds-header-button:active { background: #092419; } .ds-header-button:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Navigation link",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Header destination with a gold active underline.",
+      "html": "<a class=\"ds-nav-link\" href=\"#services\" aria-current=\"page\">Services</a>",
+      "css": ".ds-nav-link { position: relative; display: inline-flex; align-items: center; min-height: 44px; color: #365244; font: 650 15px/1.4 \"Manrope Variable\", sans-serif; text-decoration: none; } .ds-nav-link:hover, .ds-nav-link[aria-current=\"page\"] { color: #123426; } .ds-nav-link[aria-current=\"page\"]::after { content: \"\"; position: absolute; bottom: 2px; left: 0; width: 100%; height: 2px; background: #ad842e; } .ds-nav-link:active { color: #17603c; } .ds-nav-link:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Text link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "Inline path to further information.",
+      "html": "<a class=\"ds-text-link\" href=\"#services\">Explore services <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: 9px; color: #17603c; font: 750 15px/1.4 \"Manrope Variable\", sans-serif; text-decoration: none; } .ds-text-link:hover { text-decoration: underline; text-underline-offset: 4px; } .ds-text-link:active { color: #092419; } .ds-text-link:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Icon button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Circular theme or menu control.",
+      "html": "<button class=\"ds-icon-button\" aria-label=\"Switch to dark mode\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z\"/></svg></button>",
+      "css": ".ds-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background: transparent; color: #123426; border: 1px solid #c9c3ae; border-radius: 50%; } .ds-icon-button:hover { background: #eee9d9; } .ds-icon-button:active { background: #f3f6f1; } .ds-icon-button:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Service tab",
+      "kind": "chip",
+      "refersTo": "service-tab",
+      "description": "Selected service in the home page tab list.",
+      "html": "<button class=\"ds-service-tab\" role=\"tab\" aria-selected=\"true\">Bookkeeping</button>",
+      "css": ".ds-service-tab { min-height: 46px; padding: 10px 22px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #455a4d; font: 700 15px/1.4 \"Manrope Variable\", sans-serif; } .ds-service-tab[aria-selected=\"true\"] { color: #17603c; background: #f3f6f1; border-bottom-color: #17603c; } .ds-service-tab:hover, .ds-service-tab:active { color: #17603c; } .ds-service-tab:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    },
+    {
+      "name": "Service preview",
+      "kind": "card",
+      "refersTo": "service-preview",
+      "description": "Pale panel with service details and inclusions.",
+      "html": "<section class=\"ds-preview\"><div><h3 class=\"ds-preview-title\">Bookkeeping</h3><p>Accurate records and reporting for your business.</p></div><div><strong>What’s included</strong><p>Monthly financial records</p></div></section>",
+      "css": ".ds-preview { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 90px); padding: clamp(26px, 4vw, 60px); border: 1px solid #dce3d9; border-radius: 8px; background: #f3f6f1; color: #183326; font: 400 16px/1.6 \"Manrope Variable\", sans-serif; } .ds-preview-title { margin: 0; font-size: clamp(26px, 2.6vw, 42px); font-weight: 750; letter-spacing: -.04em; line-height: 1.15; } @media (max-width: 720px) { .ds-preview { grid-template-columns: 1fr; } }"
+    },
+    {
+      "name": "Form field",
+      "kind": "input",
+      "refersTo": "form-field",
+      "description": "Label and input for enquiry details.",
+      "html": "<label class=\"ds-label\">Full name <input class=\"ds-field\" placeholder=\"Your name\" required /></label>",
+      "css": ".ds-label { color: #183326; font: 700 14px/1.4 \"Manrope Variable\", sans-serif; } .ds-field { display: block; margin-top: 9px; width: 100%; border: 1px solid #aaa990; border-radius: 2px; background: #fffdf7; color: #183326; padding: 12px 13px; font: 500 15px/1.4 \"Manrope Variable\", sans-serif; } .ds-field::placeholder { color: #596454; } .ds-field:hover { border-color: #64765a; } .ds-field:active { border-color: #17603c; } .ds-field:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Light, clear financial services",
+    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.\n\nThe home page pairs a large headline with an architectural photograph clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
+    "keyCharacteristics": [
+      "White is the main surface, with pale green for supporting sections.",
+      "Strong sans-serif headings establish a clear hierarchy.",
+      "Green carries actions and selected states, with gold used for small accents.",
+      "The architecture photograph brings depth to the angled hero."
+    ],
+    "rules": [
+      {
+        "name": "The Green Action Rule",
+        "body": "Use green for primary buttons, links and active service tabs. Reserve gold for fine accents and visible focus.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use the supplied wordmark in the header and footer and reserve the crest for the favicon.",
+      "Do use the credited architecture photograph for the hero.",
+      "Do preserve visible gold focus outlines with a 4px offset.",
+      "Do respect reduced-motion preferences and retain readable text contrast in both themes."
+    ],
+    "donts": [
+      "Don't introduce AI-generated photography.",
+      "Don't use heavy shadows to separate content sections.",
+      "Don't replace the clear sans-serif hierarchy with a separate display face."
+    ]
+  }
+}

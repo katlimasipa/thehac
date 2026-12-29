@@ -28,8 +28,10 @@ The contact form prepares a message in the visitor's email application. It uses 
 
 ## Brand assets
 
-The header logo is a transparent 1600 × 600 SVG in `public/havenworth-header.svg`. The dark-background version is `public/havenworth-header-dark.svg`. The cropped footer wordmark and favicon are `public/havenworth-footer.svg` and `public/favicon.svg`.
+The supplied artwork is preserved in `brand/source`. The 1600 × 600 header master, footer wordmark, reversed wordmarks and crest favicon are in `public`. With Pillow installed, run `python scripts/prepare-brand-assets.py` to regenerate the web assets.
 
-The original geometric illustration is in `public/structure-study.svg`. Regenerate it with `python scripts/generate-structure.py`. The wordmark generator requires Windows PowerShell and Segoe UI. Run `./scripts/generate-wordmark.ps1 -Repo (Get-Location).Path` from the repository root.
+## Photography
+
+The hero uses [Windows of an Office Building](https://www.pexels.com/photo/windows-of-an-office-building-17131943/) by Egor Komarov under the [Pexels license](https://www.pexels.com/license/). The original is in `brand/source/office-building.jpg`. The site crops and lightly tones the photograph in CSS.
 
 See [DESIGN.md](DESIGN.md) for the visual system.

@@ -30,7 +30,10 @@ export default function NavBar() {
     <header className="site-header">
       <div className="page-width header-inner">
         <Link to="/" className="header-brand" aria-label="Havenworth & Co. home">
-          <img src={dark ? "/havenworth-header-dark.svg" : "/havenworth-header.svg"} width="1600" height="600" alt="Havenworth & Co." />
+          <span className="header-logo-viewport">
+            <img className="logo-light" src="/havenworth-header.png" width="1600" height="600" alt="Havenworth & Co." />
+            <img className="logo-dark" src="/havenworth-header-dark.png" width="1600" height="600" alt="" />
+          </span>
         </Link>
         <nav id="site-navigation" className={`site-nav ${open ? "is-open" : ""}`} aria-label="Main navigation">
           {links.map(({ label, to }) => (

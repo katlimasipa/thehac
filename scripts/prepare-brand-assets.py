@@ -23,7 +23,7 @@ def clean_paper(image):
 
 with Image.open(SOURCE / "horizontal.jpg") as image:
     clean_paper(image).resize((1600, 600), RESAMPLE).save(
-        PUBLIC / "havenworth-header.png", optimize=True
+        PUBLIC / "havenworth-header-logo.png", optimize=True
     )
 
 with Image.open(SOURCE / "stacked.jpg") as image:

@@ -154,6 +154,8 @@ The content width is capped at 1360px, with gutters that grow from 24px to 96px.
 
 The service heading sits above four illustrated cards and a two-column preview. The cards switch to two columns at narrower widths. Editorial sections and previews stack at 720px. The header switches to a menu at 820px, and the smallest form and footer grids stack at 420px.
 
+The services page displays complete service cards in three columns, two columns below 1050px and one below 640px. Each card retains its detail anchor, included work and enquiry link.
+
 ## Elevation & Depth
 
 The interface uses flat surfaces, fine borders and subtle changes in background color. The sticky header is separated by a bottom rule. Layered green and gold shapes add visual depth within the hero crop.
@@ -170,6 +172,7 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 - **Icon button** uses a 42px circular outline for theme and menu controls.
 - **Service card** uses a distinct vector illustration, a title and caption. Selection adds a gold border and a green arrow. Arrow keys, Home and End move between cards.
 - **Service preview** uses a deep green background and a 12px radius. The two-column panel pairs a service description with a ruled list of inclusions.
+- **Service page card** uses a colored illustration header, service description, included work and an enquiry link. The 14px corners and restrained hover border follow the existing palette.
 - **Motion** links the hero and section artwork to scroll position. Cards respond to pointer movement, and the preview animates when the selected service changes. Reduced-motion preferences disable spatial effects.
 - **Form field** uses a warm white fill, a fine border and 12px by 13px padding. Labels sit above fields, with native required-field validation.
 

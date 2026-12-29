@@ -112,8 +112,6 @@
 }
 
 [data-theme="dark"] .button:not(.button-small):hover { background: #f0cf85; border-color: #f0cf85; }
-.service-detail { transition: background-color 220ms ease; }
-.service-detail:hover { background: var(--pale); }
 .page-intro { position: relative; overflow: hidden; }
 .page-intro .page-width { position: relative; z-index: 1; }
 .page-intro::after {

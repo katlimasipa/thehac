@@ -18,7 +18,7 @@ export default function About() {
         </div>
       </section>
       <section className="section-space">
-        <div className="page-width editorial-grid">
+        <div className="page-width editorial-grid" data-reveal>
           <h2>Our approach</h2>
           <div className="prose">
             <p>We believe every business deserves professional accounting support. Our team brings together finance, compliance and business advisory expertise to help clients navigate their obligations.</p>
@@ -27,7 +27,7 @@ export default function About() {
         </div>
       </section>
       <section className="section-space tinted-section">
-        <div className="page-width editorial-grid">
+        <div className="page-width editorial-grid" data-reveal>
           <h2>Our values</h2>
           <div className="value-list">
             {values.map(([title, text]) => <div key={title}><h3>{title}</h3><p>{text}</p></div>)}
@@ -35,7 +35,7 @@ export default function About() {
         </div>
       </section>
       <section className="section-space">
-        <div className="page-width editorial-grid">
+        <div className="page-width editorial-grid" data-reveal>
           <h2>Who we support</h2>
           <div className="prose">
             <p>From startups setting up their financial systems to growing enterprises managing ongoing compliance, we support businesses at different stages.</p>

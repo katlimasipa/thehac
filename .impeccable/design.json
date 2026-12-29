@@ -240,9 +240,24 @@
     "shadows": [],
     "motion": [
       {
-        "name": "transition",
-        "value": "180ms ease",
-        "purpose": "Button colors and arrow movement."
+        "name": "scroll",
+        "value": "Scroll-linked",
+        "purpose": "Reading progress and movement in hero, service and about artwork."
+      },
+      {
+        "name": "reveal",
+        "value": "650ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Section entrances with staggered service artwork."
+      },
+      {
+        "name": "interaction",
+        "value": "240–650ms",
+        "purpose": "Pointer-responsive illustrations, hover sheen and service selection."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Disable spatial motion and retain visible interaction feedback."
       }
     ],
     "breakpoints": [
@@ -306,20 +321,20 @@
       "css": ".ds-icon-button { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; background: transparent; color: #123426; border: 1px solid #c9c3ae; border-radius: 50%; } .ds-icon-button:hover { background: #eee9d9; } .ds-icon-button:active { background: #f3f6f1; } .ds-icon-button:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
     },
     {
-      "name": "Service tab",
-      "kind": "chip",
+      "name": "Service card",
+      "kind": "card",
       "refersTo": "service-tab",
-      "description": "Selected service in the home page tab list.",
-      "html": "<button class=\"ds-service-tab\" role=\"tab\" aria-selected=\"true\">Bookkeeping</button>",
-      "css": ".ds-service-tab { min-height: 46px; padding: 10px 22px; border: 0; border-bottom: 2px solid transparent; background: transparent; color: #455a4d; font: 700 15px/1.4 \"Manrope Variable\", sans-serif; } .ds-service-tab[aria-selected=\"true\"] { color: #17603c; background: #f3f6f1; border-bottom-color: #17603c; } .ds-service-tab:hover, .ds-service-tab:active { color: #17603c; } .ds-service-tab:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
+      "description": "Illustrated, keyboard-accessible service selector.",
+      "html": "<button class=\"ds-service-card\" role=\"tab\" aria-selected=\"true\"><span class=\"ds-art\" aria-hidden=\"true\"></span><strong>Bookkeeping</strong><small>Records &amp; reporting</small></button>",
+      "css": ".ds-service-card { display: block; overflow: hidden; border: 1px solid #dce3d9; border-radius: 12px; background: #fff; color: #183326; text-align: left; } .ds-service-card[aria-selected=\"true\"], .ds-service-card:hover { border-color: #b18a36; } .ds-art { display: block; aspect-ratio: 280 / 160; background: #245739; } .ds-service-card strong, .ds-service-card small { display: block; padding-inline: 20px; } .ds-service-card:focus-visible { outline: 3px solid #b18a36; outline-offset: 4px; }"
     },
     {
       "name": "Service preview",
       "kind": "card",
       "refersTo": "service-preview",
-      "description": "Pale panel with service details and inclusions.",
+      "description": "Deep green panel with service details and inclusions.",
       "html": "<section class=\"ds-preview\"><div><h3 class=\"ds-preview-title\">Bookkeeping</h3><p>Accurate records and reporting for your business.</p></div><div><strong>What’s included</strong><p>Monthly financial records</p></div></section>",
-      "css": ".ds-preview { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 90px); padding: clamp(26px, 4vw, 60px); border: 1px solid #dce3d9; border-radius: 8px; background: #f3f6f1; color: #183326; font: 400 16px/1.6 \"Manrope Variable\", sans-serif; } .ds-preview-title { margin: 0; font-size: clamp(26px, 2.6vw, 42px); font-weight: 750; letter-spacing: -.04em; line-height: 1.15; } @media (max-width: 720px) { .ds-preview { grid-template-columns: 1fr; } }"
+      "css": ".ds-preview { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 90px); padding: clamp(28px, 4vw, 64px); border-radius: 12px; background: #123b29; color: #f6f2df; font: 400 16px/1.6 \"Manrope Variable\", sans-serif; } .ds-preview-title { margin: 0; font-size: clamp(26px, 2.6vw, 42px); font-weight: 750; } @media (max-width: 720px) { .ds-preview { grid-template-columns: 1fr; } }"
     },
     {
       "name": "Form field",
@@ -332,17 +347,18 @@
   ],
   "narrative": {
     "northStar": "Light, clear financial services",
-    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied horizontal logo identifies the firm in the header, and the supplied stacked logo appears in the footer. The header and footer retain light surfaces in both themes.\n\nThe home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
+    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied horizontal logo identifies the firm in the header, and the supplied stacked logo appears in the footer. The header and footer retain light surfaces in both themes.\n\nThe home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Illustrated service cards let visitors explore the firm's work in place. Scroll-linked artwork and pointer-responsive details bring depth to the experience.",
     "keyCharacteristics": [
       "White is the main surface, with pale green for supporting sections.",
       "Strong sans-serif headings establish a clear hierarchy.",
       "Green carries actions and selected states, with gold used for small accents.",
-      "The geometric artwork brings depth to the angled hero."
+      "The geometric artwork brings depth to the angled hero.",
+      "Distinct service illustrations respond to pointer movement and scroll position."
     ],
     "rules": [
       {
         "name": "The Green Action Rule",
-        "body": "Use green for primary buttons, links and active service tabs. Reserve gold for fine accents and visible focus.",
+        "body": "Use green for primary buttons, links and active service cards. Reserve gold for fine accents and visible focus.",
         "section": "colors"
       }
     ],

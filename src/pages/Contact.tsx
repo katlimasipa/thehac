@@ -11,7 +11,7 @@ export default function Contact() {
         </div>
       </section>
       <section className="section-space">
-        <div className="page-width contact-layout">
+        <div className="page-width contact-layout" data-reveal>
           <aside className="contact-details">
             <h2>Contact details</h2>
             <div><h3>Email</h3><a href="mailto:info.thehacco@gmail.com">info.thehacco@gmail.com</a></div>

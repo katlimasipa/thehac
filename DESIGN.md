@@ -77,13 +77,14 @@ components:
     rounded: "{rounded.circle}"
     size: "42px"
   service-tab:
-    backgroundColor: "{colors.pale}"
-    textColor: "{colors.green}"
-    padding: "10px 22px"
-    height: "46px"
+    backgroundColor: "{colors.white}"
+    textColor: "{colors.ink}"
+    rounded: "12px"
+    padding: "clamp(14px, 1.6vw, 25px)"
   service-preview:
-    backgroundColor: "{colors.pale}"
-    rounded: "{rounded.panel}"
+    backgroundColor: "#123b29"
+    textColor: "#f6f2df"
+    rounded: "12px"
     padding: "clamp(26px, 4vw, 60px)"
   form-field:
     backgroundColor: "#fffdf7"
@@ -100,7 +101,7 @@ components:
 
 White space and strong green typography give the site a clear, approachable character. The supplied horizontal logo identifies the firm in the header, and the supplied stacked logo appears in the footer. The header and footer retain light surfaces in both themes to preserve the artwork.
 
-The home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.
+The home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Illustrated service cards let visitors explore the firm's work in place. Scroll-linked artwork, a reading indicator and pointer-responsive details bring depth to the experience.
 
 **Key Characteristics:**
 
@@ -151,7 +152,7 @@ Manrope Variable supplies all interface typography. The locally served sans-seri
 
 The content width is capped at 1360px, with gutters that grow from 24px to 96px. The home hero places copy on the left and angled geometric artwork on the right. The artwork moves beneath the copy at 720px and below.
 
-Section padding scales from 58px to 112px. The service heading and tabs are centered above a two-column preview. Editorial sections and previews stack at 720px. The header switches to a menu at 820px, and the smallest form and footer grids stack at 420px.
+The service heading sits above four illustrated cards and a two-column preview. The cards switch to two columns at narrower widths. Editorial sections and previews stack at 720px. The header switches to a menu at 820px, and the smallest form and footer grids stack at 420px.
 
 ## Elevation & Depth
 
@@ -167,8 +168,9 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 - **Text link** pairs bold green text with an arrow. Hover underlines the text and shifts the arrow slightly.
 - **Navigation** uses a sticky white header and a gold underline for the active destination. The mobile menu opens below the header and supports Escape dismissal.
 - **Icon button** uses a 42px circular outline for theme and menu controls.
-- **Service tab** uses a 46px minimum height and a green underline with a pale fill when selected. Arrow keys, Home and End move between tabs.
-- **Service preview** uses a pale background, an 8px radius and a fine border. The two-column panel pairs a service description with a ruled list of inclusions.
+- **Service card** uses a distinct vector illustration, a title and caption. Selection adds a gold border and a green arrow. Arrow keys, Home and End move between cards.
+- **Service preview** uses a deep green background and a 12px radius. The two-column panel pairs a service description with a ruled list of inclusions.
+- **Motion** links the hero and section artwork to scroll position. Cards respond to pointer movement, and the preview animates when the selected service changes. Reduced-motion preferences disable spatial effects.
 - **Form field** uses a warm white fill, a fine border and 12px by 13px padding. Labels sit above fields, with native required-field validation.
 
 ## Do's and Don'ts
@@ -190,4 +192,4 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 
 The supplied logo files are preserved in `brand/source`. The 1600 × 600 horizontal header master, stacked footer logo and crest favicon are in `public`.
 
-The hero uses the locally authored `public/green-planes.svg`, built from layered green planes, gold edges and fine diagonal lines. Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the logo assets.
+The hero uses locally authored artwork in `src/components/HeroArtwork.tsx`, built from layered green planes, gold edges and fine diagonal lines. Service illustrations live in `src/components/ServiceArtwork.tsx`. Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the logo assets.

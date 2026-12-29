@@ -14,7 +14,7 @@ export default function Services() {
       <section className="section-space">
         <div className="page-width service-detail-list">
           {services.map(({ id, title, content, features }) => (
-            <article className="service-detail" id={id} key={id}>
+            <article className="service-detail" id={id} key={id} data-reveal>
               <div>
                 <h2>{title}</h2>
                 <p>{content}</p>

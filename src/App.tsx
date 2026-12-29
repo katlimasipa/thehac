@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
+import PageMotion from "./components/PageMotion";
 import Index from "./pages/Index";
 import Services from "./pages/Services";
 import About from "./pages/About";
@@ -33,6 +34,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <PageNavigation />
+      <PageMotion />
       <a className="skip-link" href="#main-content">Skip to content</a>
       <div className="site-shell">
         <NavBar />

@@ -1,45 +1,35 @@
-## HAC – The Home of Accounting Consulting
+# Havenworth & Co.
 
-This is a React + Vite + TypeScript single‑page application for HAC, “The Home of Accounting Consulting”.  
-It uses shadcn‑ui and Tailwind CSS for UI components and styling, and React Router for client‑side routing.
+The website for Havenworth And Company, a South African accounting and business services firm. Built with React, TypeScript, Vite and React Router.
 
-### Tech stack
-
-- Vite
-- React 18
-- TypeScript
-- shadcn‑ui
-- Tailwind CSS
-- React Router
-
-### Local development
+## Run locally
 
 ```sh
-git clone https://github.com/thehaccountant/thehac.git
-cd thehac
-npm install
+npm ci
 npm run dev
 ```
 
-The app will be available on the port printed in the terminal (by default `http://localhost:5173`).
+Open the address printed by Vite.
 
-### Production build
+## Check and build
 
 ```sh
+npm run lint
+npx tsc --noEmit -p tsconfig.app.json
 npm run build
-```
-
-This generates a static production build in the `dist` directory, suitable for hosting on services like Cloudflare Pages.
-
-### Preview the production build locally
-
-```sh
 npm run preview
 ```
 
-### Deployment
+The production site is written to `dist`. Configure the hosting provider to serve `index.html` for unknown paths so client-side routes work on refresh.
 
-You can deploy the contents of the `dist` directory to any static hosting provider (e.g. Cloudflare Pages, Netlify, Vercel, S3 + CDN). For Cloudflare Pages, use:
+## Enquiries
 
-- Build command: `npm run build`
-- Build output directory: `dist`
+The contact form prepares a message in the visitor's email application. It uses the business email address already present in the site. No submission service is configured.
+
+## Brand assets
+
+The header logo is a transparent 1600 × 600 SVG in `public/havenworth-header.svg`. The dark-background version is `public/havenworth-header-dark.svg`. The cropped footer wordmark and favicon are `public/havenworth-footer.svg` and `public/favicon.svg`.
+
+The original geometric illustration is in `public/structure-study.svg`. Regenerate it with `python scripts/generate-structure.py`. The wordmark generator requires Windows PowerShell and Segoe UI. Run `./scripts/generate-wordmark.ps1 -Repo (Get-Location).Path` from the repository root.
+
+See [DESIGN.md](DESIGN.md) for the visual system.

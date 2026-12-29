@@ -332,12 +332,12 @@
   ],
   "narrative": {
     "northStar": "Light, clear financial services",
-    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.\n\nThe home page pairs a large headline with an architectural photograph clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
+    "overview": "White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.\n\nThe home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.",
     "keyCharacteristics": [
       "White is the main surface, with pale green for supporting sections.",
       "Strong sans-serif headings establish a clear hierarchy.",
       "Green carries actions and selected states, with gold used for small accents.",
-      "The architecture photograph brings depth to the angled hero."
+      "The geometric artwork brings depth to the angled hero."
     ],
     "rules": [
       {
@@ -348,12 +348,12 @@
     ],
     "dos": [
       "Do use the supplied wordmark in the header and footer and reserve the crest for the favicon.",
-      "Do use the credited architecture photograph for the hero.",
+      "Do use original green and gold geometric artwork for the hero.",
       "Do preserve visible gold focus outlines with a 4px offset.",
       "Do respect reduced-motion preferences and retain readable text contrast in both themes."
     ],
     "donts": [
-      "Don't introduce AI-generated photography.",
+      "Don't introduce unsupplied photography.",
       "Don't use heavy shadows to separate content sections.",
       "Don't replace the clear sans-serif hierarchy with a separate display face."
     ]

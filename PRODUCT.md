@@ -20,4 +20,4 @@ The site lists the services and their associated work, provides information abou
 
 ## Brand Commitments
 
-The full name is Havenworth And Company. The short name is Havenworth & Co. The redesign uses the supplied green and gold wordmark, a 1600 × 600 header logo and a footer wordmark. The supplied crest is reserved for the favicon. Photography is real, licensed and credited in the README.
+The full name is Havenworth And Company. The short name is Havenworth & Co. The redesign uses the supplied green and gold wordmark, a 1600 × 600 header logo and a footer wordmark. The supplied crest is reserved for the favicon. No photographs are used.

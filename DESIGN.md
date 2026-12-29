@@ -100,14 +100,14 @@ components:
 
 White space and strong green typography give the site a clear, approachable character. The supplied wordmark identifies the firm in the header and footer, while the crest is reserved for the favicon. Transparent reversed wordmarks preserve the identity in the dark theme.
 
-The home page pairs a large headline with an architectural photograph clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.
+The home page pairs a large headline with an original green and gold geometric SVG clipped along a diagonal. Pale green surfaces and restrained gold details support the content. Service tabs let visitors explore the firm's work in place.
 
 **Key Characteristics:**
 
 - White is the main surface, with pale green for supporting sections.
 - Strong sans-serif headings establish a clear hierarchy.
 - Green carries actions and selected states, with gold used for small accents.
-- The architecture photograph brings depth to the angled hero.
+- The geometric artwork brings depth to the angled hero.
 
 ## Colors
 
@@ -149,17 +149,17 @@ Manrope Variable supplies all interface typography. The locally served sans-seri
 
 ## Layout
 
-The content width is capped at 1360px, with gutters that grow from 24px to 96px. The home hero places copy on the left and an angled architecture photograph on the right. The photograph moves beneath the copy at 720px and below.
+The content width is capped at 1360px, with gutters that grow from 24px to 96px. The home hero places copy on the left and angled geometric artwork on the right. The artwork moves beneath the copy at 720px and below.
 
 Section padding scales from 58px to 112px. The service heading and tabs are centered above a two-column preview. Editorial sections and previews stack at 720px. The header switches to a menu at 820px, and the smallest form and footer grids stack at 420px.
 
 ## Elevation & Depth
 
-The interface uses flat surfaces, fine borders and subtle changes in background color. The sticky header is separated by a bottom rule. The architectural photograph adds visual depth within the hero crop.
+The interface uses flat surfaces, fine borders and subtle changes in background color. The sticky header is separated by a bottom rule. Layered green and gold shapes add visual depth within the hero crop.
 
 ## Shapes
 
-Buttons have 4px corners, fields have 2px corners and the service preview has 8px corners. Theme and menu controls are circular. The hero photograph is clipped along a diagonal, which changes shape on smaller screens.
+Buttons have 4px corners, fields have 2px corners and the service preview has 8px corners. Theme and menu controls are circular. The hero artwork is clipped along a diagonal, which changes shape on smaller screens.
 
 ## Components
 
@@ -176,13 +176,13 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 ### Do:
 
 - **Do** use the supplied wordmark in the header and footer and reserve the crest for the favicon.
-- **Do** use the credited architecture photograph for the hero.
+- **Do** use original green and gold geometric artwork for the hero.
 - **Do** preserve visible gold focus outlines with a 4px offset.
 - **Do** respect reduced-motion preferences and retain readable text contrast in both themes.
 
 ### Don't:
 
-- **Don't** introduce AI-generated photography.
+- **Don't** introduce unsupplied photography.
 - **Don't** use heavy shadows to separate content sections.
 - **Don't** replace the clear sans-serif hierarchy with a separate display face.
 
@@ -190,4 +190,4 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 
 The supplied logo files are preserved in `brand/source`. The 1600 × 600 header master, web wordmark and favicon are in `public`. Transparent reversed wordmarks serve the dark theme. The crest appears only in the favicon.
 
-The hero uses `public/office-building.webp`, derived from `brand/source/office-building.jpg`. The source is [Windows of an office building by Egor Komarov on Pexels](https://www.pexels.com/photo/windows-of-an-office-building-17131943/). Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the web assets.
+The hero uses the locally authored `public/green-planes.svg`, built from layered green planes, gold edges and fine diagonal lines. Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the logo assets.

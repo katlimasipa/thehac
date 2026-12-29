@@ -33,7 +33,7 @@ export default function Index() {
     <>
       <section className="home-hero">
         <div className="hero-art" aria-hidden="true">
-          <img src="/office-building.webp" alt="" width="1600" height="1199" fetchPriority="high" />
+          <img src="/green-planes.svg" alt="" width="720" height="560" />
         </div>
         <div className="page-width hero-content">
           <div className="hero-copy">

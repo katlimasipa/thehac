@@ -54,6 +54,3 @@ with Image.open(SOURCE / "crest.jpg") as image:
     icon = ImageOps.fit(crest, (256, 256), method=RESAMPLE)
     icon.save(PUBLIC / "favicon.png", optimize=True)
     icon.save(PUBLIC / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48), (64, 64)])
-
-with Image.open(SOURCE / "office-building.jpg") as image:
-    image.save(PUBLIC / "office-building.webp", quality=87, method=6)

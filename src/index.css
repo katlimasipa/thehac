@@ -45,9 +45,9 @@ main { flex: 1; }
   z-index: 10;
   background: #fff;
   color: #183326;
-  border-bottom: 1px solid #e2e7df;
+  border-bottom: 1px solid transparent;
 }
-.header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 25px; padding-block: clamp(12px, 1.2vw, 20px) 10px; }
 .header-brand { display: block; width: clamp(260px, 24vw, 345px); flex: 0 0 auto; }
 .header-logo-viewport { position: relative; display: block; overflow: hidden; aspect-ratio: 1230 / 298; }
 .header-logo-viewport img { position: absolute; top: 50%; left: -1.626%; width: 104.065%; max-width: none; height: auto; transform: translateY(-50%); mix-blend-mode: multiply; }
@@ -211,7 +211,7 @@ main { flex: 1; }
 [data-theme="dark"] .contact-form input, [data-theme="dark"] .contact-form select, [data-theme="dark"] .contact-form textarea { background: #153625; color: var(--ink); border-color: #64765a; }
 [data-theme="dark"] .contact-form input::placeholder, [data-theme="dark"] .contact-form textarea::placeholder { color: #c8d1bd; }
 [data-theme="dark"] .button:not(.button-small) { color: #142719; }
-[data-theme="dark"] .site-header { background: #fff; color: #183326; border-color: #dce3d9; }
+[data-theme="dark"] .site-header { background: #fff; color: #183326; border-color: transparent; }
 [data-theme="dark"] .home-hero { background: #102b1d; border-color: #38513e; }
 [data-theme="dark"] .hero-copy h1 span { color: #e2bd70; }
 [data-theme="dark"] .nav-link { color: #365244; }

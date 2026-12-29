@@ -10,7 +10,7 @@
   flex-direction: column;
   min-width: 0;
   overflow: hidden;
-  scroll-margin-top: 105px;
+  scroll-margin-top: clamp(105px, 9vw, 140px);
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--paper);

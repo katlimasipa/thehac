@@ -31,7 +31,7 @@ export default function NavBar() {
       <div className="page-width header-inner">
         <Link to="/" className="header-brand" aria-label="Havenworth & Co. home">
           <span className="header-logo-viewport">
-            <img src="/havenworth-header-logo.png" width="1600" height="600" alt="Havenworth & Co. — A safe haven for your business." />
+            <img src="/havenworth-header-logo.png?v=3" width="1600" height="600" alt="Havenworth & Co. — A safe haven for your business." />
           </span>
         </Link>
         <nav id="site-navigation" className={`site-nav ${open ? "is-open" : ""}`} aria-label="Main navigation">

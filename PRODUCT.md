@@ -20,4 +20,4 @@ The site lists the services and their associated work, provides information abou
 
 ## Brand Commitments
 
-The full name is Havenworth And Company. The short name is Havenworth & Co. The redesign uses the supplied 1600 × 600 horizontal header logo, stacked footer logo and crest favicon. No photographs are used.
+The full name is Havenworth And Company. The short name is Havenworth & Co. The site uses the supplied horizontal header logo, stacked footer logo and monogram favicon. No photographs are used.

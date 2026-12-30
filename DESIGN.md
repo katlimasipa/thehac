@@ -193,6 +193,6 @@ Buttons have 4px corners, fields have 2px corners and the service preview has 8p
 
 ## Assets
 
-The supplied logo files are preserved in `brand/source`. The 1600 × 600 horizontal header master, stacked footer logo and crest favicon are in `public`.
+The supplied logo files are preserved in `brand/source`. The 1600 × 600 horizontal header master, stacked footer logo and monogram favicon are in `public`.
 
 The hero uses locally authored artwork in `src/components/HeroArtwork.tsx`, built from layered green planes, gold edges and fine diagonal lines. Service illustrations live in `src/components/ServiceArtwork.tsx`. Run `python scripts/prepare-brand-assets.py` with Pillow installed to regenerate the logo assets.

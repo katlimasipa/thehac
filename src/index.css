@@ -184,6 +184,11 @@ main { flex: 1; }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: #596454; opacity: 1; }
 .contact-form textarea { resize: vertical; }
 .contact-form .button { justify-self: start; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact-actions .button-secondary { background: transparent; color: var(--green); border-color: var(--green); }
+.contact-actions .button-secondary:hover { background: var(--pale); border-color: var(--green); }
+[data-theme="dark"] .contact-actions .button.button-secondary { color: var(--green); }
+[data-theme="dark"] .contact-actions .button.button-secondary:hover { background: var(--pale); border-color: var(--green); }
 .form-note, .draft-notice { color: var(--muted); font-size: 14px; line-height: 1.5; }
 .draft-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--green); }
 .draft-notice a { text-decoration: underline; }

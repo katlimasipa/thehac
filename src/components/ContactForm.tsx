@@ -2,6 +2,7 @@ import { useState, type FormEvent } from "react";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { useSearchParams } from "react-router-dom";
 import { services } from "../services";
+import ServiceSelect from "./ServiceSelect";
 
 export default function ContactForm() {
   const [params] = useSearchParams();
@@ -35,12 +36,7 @@ export default function ContactForm() {
         <label>Phone number <small>Optional</small>
           <input name="phone" type="tel" autoComplete="tel" placeholder="+27" />
         </label>
-        <label>Service <small>Optional</small>
-          <select name="service" value={service} onChange={event => setService(event.target.value)}>
-            <option value="">Select a service</option>
-            {services.map(item => <option key={item.id} value={item.title}>{item.title}</option>)}
-          </select>
-        </label>
+        <ServiceSelect value={service} onChange={setService} />
       </div>
       <label>Message <span aria-hidden="true">*</span>
         <textarea name="message" rows={5} required placeholder="Tell us how we can help." />

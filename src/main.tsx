@@ -4,5 +4,6 @@ import '@fontsource-variable/manrope/wght.css'
 import './index.css'
 import './experience.css'
 import './service-cards.css'
+import './contact-select.css'
 
 createRoot(document.getElementById("root")!).render(<App />);

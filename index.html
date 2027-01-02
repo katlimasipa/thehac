@@ -2,6 +2,23 @@
 <html lang="en-ZA">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      const initialPath = location.pathname + location.search;
+      const initialFragment = location.hash;
+      // Prevent the browser from jumping to a fragment during the initial load.
+      if (initialFragment) history.replaceState(history.state, "", initialPath);
+      window.addEventListener("pageshow", () => {
+        if (initialFragment && location.pathname + location.search === initialPath && !location.hash) {
+          history.replaceState(history.state, "", initialPath + initialFragment);
+          window.dispatchEvent(new PopStateEvent("popstate", { state: history.state }));
+        }
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+      });
+      window.addEventListener("hashchange", () => {
+        if (location.hash !== "#main-content") window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+      });
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
     <link rel="icon" type="image/png" sizes="256x256" href="/favicon.png?v=3" />

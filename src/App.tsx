@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
@@ -11,8 +11,9 @@ import ThankYou from "./pages/ThankYou";
 import NotFound from "./pages/NotFound";
 
 function PageNavigation() {
-  const { pathname, hash } = useLocation();
-  useEffect(() => {
+  const { pathname, search, hash, key } = useLocation();
+  const previousPath = useRef(pathname);
+  useLayoutEffect(() => {
     const titles: Record<string, string> = {
       "/": "Accounting & Business Services",
       "/services": "Our Services",
@@ -21,12 +22,12 @@ function PageNavigation() {
       "/thank-you": "Thank You",
     };
     document.title = `${titles[pathname] ?? "Page Not Found"} | Havenworth & Co.`;
-    if (hash) {
-      requestAnimationFrame(() => document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView());
-    } else {
-      window.scrollTo(0, 0);
+    // Keep the skip link working when it targets the current page.
+    if (hash !== "#main-content" || previousPath.current !== pathname) {
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     }
-  }, [pathname, hash]);
+    previousPath.current = pathname;
+  }, [pathname, search, hash, key]);
   return null;
 }
 

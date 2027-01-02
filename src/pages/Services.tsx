@@ -2,7 +2,7 @@ import {
   ArrowUpRight, BadgeCheck, Building2, CalendarCheck, ClipboardList, FileCheck2,
   FileText, HardHat, Landmark, ReceiptText, Ship, ShieldCheck, UsersRound, BookOpenText,
 } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { services } from "../services";
 
 const serviceArt = {
@@ -39,6 +39,12 @@ function ServiceCardArt({ id, index }: { id: string, index: number }) {
 }
 
 export default function Services() {
+  const { hash } = useLocation();
+  const requestedId = hash.slice(1);
+  const orderedServices = [
+    ...services.filter(service => service.id === requestedId),
+    ...services.filter(service => service.id !== requestedId),
+  ];
   return (
     <>
       <section className="page-intro">
@@ -49,7 +55,7 @@ export default function Services() {
       </section>
       <section className="section-space">
         <div className="page-width service-tile-grid">
-          {services.map(({ id, title, content, features }, index) => (
+          {orderedServices.map(({ id, title, content, features }, index) => (
             <article className="service-tile" id={id} key={id} data-reveal>
               <ServiceCardArt id={id} index={index} />
               <div className="service-tile-body">
